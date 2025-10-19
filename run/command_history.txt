@@ -1,0 +1,11 @@
+/function minecraft:poopoocommand
+/function mod:noise
+/function diamondstar_datapack:noise
+/summon minecraft:zombie
+/gamemode survival
+/playsound minecraft:ui.toast.challenge_complete master @a
+/function minecraft:poopoocommand
+/function minecraft:morenoise
+/function minecraft:poopoocommand
+/function minecraft:morenoise
+/function diamondstar_datapack:noise

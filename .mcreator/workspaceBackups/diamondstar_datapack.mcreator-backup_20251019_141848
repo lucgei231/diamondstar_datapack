@@ -1,0 +1,97 @@
+{
+  "mod_elements": [
+    {
+      "name": "Poopoocommand",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopoocommand",
+      "metadata": {
+        "files": [
+          "src/main/data/minecraft/function/poopoocommand.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "Noise",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "noise",
+      "metadata": {
+        "files": [
+          "src/main/data/diamondstar_datapack/function/noise.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "Poopoo",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopoo",
+      "metadata": {
+        "files": [
+          "src/main/data/diamondstar_datapack/advancement/poopoo.json"
+        ]
+      }
+    },
+    {
+      "name": "Morenoise",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "morenoise",
+      "metadata": {
+        "files": [
+          "src/main/data/minecraft/function/morenoise.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "Bell",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bell",
+      "metadata": {
+        "files": [
+          "src/main/data/diamondstar_datapack/advancement/recipes/bell.json",
+          "src/main/data/diamondstar_datapack/recipe/bell.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "diamondstar_datapack",
+    "modName": "Diamondstar Datapack",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "datapack-1.21.8",
+    "modElementsPackage": "net.mcreator.diamondstardatapack"
+  },
+  "mcreatorVersion": 202500338713
+}

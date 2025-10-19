@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:bell",
+    "count": 1
+  }
+}
