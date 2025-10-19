@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head"
+    },
+    "title": "Zombie Hit Me!",
+    "description": "Get hit by a zombie",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "poopoo_0": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "taken": {
+            "min": 0,
+            "max": 11111111
+          },
+          "source_entity": {
+            "type": "zombie"
+          },
+          "blocked": false
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "function": "diamondstar_datapack:noise"
+  },
+  "parent": "minecraft:adventure/adventuring_time"
+}
